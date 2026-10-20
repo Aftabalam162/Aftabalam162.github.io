@@ -1,0 +1,6 @@
+
+# Crawling rules for Learn Urdu Project
+User-agent: *
+Allow: /learn-urdu-project/
+
+Sitemap: https://aftabalam162.github.io/learn-urdu-project/sitemap.xml
